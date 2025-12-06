@@ -1,0 +1,10 @@
+{
+  "name": "certificate-bot",
+  "version": "1.0.0",
+  "main": "index.js",
+  "dependencies": {
+    "docx": "^9.5.1",
+    "node-telegram-bot-api": "^0.61.0",
+    "pdf-lib": "^1.17.1"
+  }
+}
