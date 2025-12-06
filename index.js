@@ -3,7 +3,7 @@ const fs = require("fs");
 const path = require("path");
 const { fillCertificate } = require("./helpers/certificate");
 
-const token = "8236832488:AAEoKuaKrUynKj8kpB7HucNofQzYitGyzS0"; // o'zingizning bot tokeningizni kiriting
+; // o'zingizning bot tokeningizni kiriting
 const bot = new TelegramBot(token, { polling: true });
 
 let users = {};
